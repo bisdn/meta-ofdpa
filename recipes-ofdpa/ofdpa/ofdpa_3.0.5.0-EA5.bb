@@ -1,9 +1,9 @@
 DESCRIPTION = ""
 LICENSE = "CLOSED"
 
-PR = "r47"
+PR = "r47.2"
 SDK_VERSION = "6.5.24"
-SRCREV_ofdpa = "92e718d2608c9a839e855a5a5df7881d40cd56ab"
+SRCREV_ofdpa = "c6ca80ece149534eee2da722e34f6d38f16fdf7e"
 SRCREV_sdk = "0b149ddfa3878e65eb217a11dddb999d3e205d03"
 
 inherit systemd python3-dir
